@@ -17,7 +17,7 @@
 🌐 [简体中文](https://github.com/NewLifeX/NewLife.MQTT/blob/master/README.zh-CN.md) | [繁體中文](https://github.com/NewLifeX/NewLife.MQTT/blob/master/README.zh-TW.md) | [Español](https://github.com/NewLifeX/NewLife.MQTT/blob/master/README.es.md) | [Deutsch](https://github.com/NewLifeX/NewLife.MQTT/blob/master/README.de.md) | [日本語](https://github.com/NewLifeX/NewLife.MQTT/blob/master/README.ja.md) | [Français](https://github.com/NewLifeX/NewLife.MQTT/blob/master/README.fr.md) | [Português](https://github.com/NewLifeX/NewLife.MQTT/blob/master/README.pt.md) | [Русский](https://github.com/NewLifeX/NewLife.MQTT/blob/master/README.ru.md) | [한국어](https://github.com/NewLifeX/NewLife.MQTT/blob/master/README.ko.md) | [العربية](https://github.com/NewLifeX/NewLife.MQTT/blob/master/README.ar.md)
 <!-- lang:end -->
 
-**NewLife.MQTT** is a **fully self-developed, zero third-party dependency, MIT-licensed** complete MQTT protocol implementation. A single NuGet package provides both a fully featured `MqttClient` and a high-performance `MqttServer` (broker), covering every mainstream runtime from .NET Framework 4.5 to .NET 10.
+**NewLife.MQTT** is a **fully self-developed, zero third-party dependency, MIT-licensed** complete MQTT protocol implementation. A single NuGet package provides both a fully featured `MqttClient` and a high-performance `MqttServer` (broker), covering every mainstream runtime from .NET Framework 4.5 to .NET 11.
 
 ## 📖 Documentation Navigation
 

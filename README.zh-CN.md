@@ -15,7 +15,7 @@
 🌐 [English](README.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md) | [Deutsch](README.de.md) | [日本語](README.ja.md) | [Français](README.fr.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [한국어](README.ko.md) | [العربية](README.ar.md)
 <!-- lang:end -->
 
-**NewLife.MQTT** 是一款**纯国产自主研发、零第三方依赖、MIT 开源**的 MQTT 完整协议实现，以单一 NuGet 包同时提供功能完整的 `MqttClient` 客户端和高性能 `MqttServer` 服务端（Broker），覆盖 .NET Framework 4.5 至 .NET 10 全部主流运行时。
+**NewLife.MQTT** 是一款**纯国产自主研发、零第三方依赖、MIT 开源**的 MQTT 完整协议实现，以单一 NuGet 包同时提供功能完整的 `MqttClient` 客户端和高性能 `MqttServer` 服务端（Broker），覆盖 .NET Framework 4.5 至 .NET 11 全部主流运行时。
 
 > ℹ️ 本中文版与 [English README](README.md) 同批维护；若两者内容不一致，以英文版为对外口径。
 

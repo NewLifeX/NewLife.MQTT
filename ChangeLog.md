@@ -1,5 +1,33 @@
 # 新生命MQTT协议 - 版本变更历史
 
+## v4.1.2026.1201 (2026-12-01)
+
+### 目标框架
+- **新增 net11.0 目标**：包资产增加 net11.0 及其 -windows 变体；CI 测试矩阵、AOT 分析器与包资产校验同步支持；README 与架构文档的运行时覆盖范围更新为 .NET Framework 4.5 至 .NET 11
+
+### 本地化
+- **配置项显示名按当前语言翻译**：新增 `LocalizedDisplayNameAttribute`，服务端 `MqttSetting` 及 7 个配置项在界面按当前语言显示译文（此前词表已有译文但特性不翻译，显示名一直输出英文）
+- **本地化校验脚本增强**：新增 `LocalizedDisplayName` 源码消息扫描，路径过滤兼容 Linux 分隔符
+
+### 存储组件
+- **实体连接名与工厂静态注册修复**：两个 XCode 实体补齐 `BindTable` 的 `ConnName=Mqtt`，修复首次访问数据库即抛 `ArgumentNullException`、`DbExchange` 无法零配置使用的问题；静态构造函数改走 `EntityFactory.GetFactory<T>()` 静态注册，JIT 与 AOT 均可用
+
+### 依赖更新（全部正式版）
+- **NewLife.Core 12.1.2026.1201**：主库、服务端、示例与测试统一升级
+- **NewLife.XCode 12.4.2026.1201、NewLife.Redis 7.0.2026.1201**：存储组件升级到最新正式版
+- **NewLife.Stardust 3.11.2026.1201**：服务端集群组件为最新正式版
+- **NewLife.UnitTest 1.2.2026.1201**：测试基线由 `1.1.2026.301-beta0617` 预发布版切换到正式版
+- **构建与测试工具**：Microsoft.SourceLink.GitHub 11.0.100、Microsoft.NET.Test.Sdk 18.12.0、xunit.runner.visualstudio 4.0.1、coverlet.collector 10.1.1
+
+### 质量与 CI
+- **NuGet 发布改用 Trusted Publishing（OIDC）**：保留 nugetKey 兜底，无需长期保管明文密钥
+- **GitHub Actions 升级到最新主版本**：消除 Node.js 20 弃用告警
+- **[fix]** 修复非中文环境下本地化断言失败：断言改用当前语言译文
+- **[fix]** 修复全球化不变模式（InvariantGlobalization）下 AOT 冒烟的语言表断言失败
+- **[fix]** 修复移动端与 s390x 冒烟流水线失败
+
+---
+
 ## v4.0.2026.1024 (2026-10-24)
 
 ### 破坏性变更（v4.0 升级须知）

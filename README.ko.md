@@ -16,7 +16,7 @@
 
 > 이 번역은 [English README](README.md)보다 늦을 수 있습니다.
 
-**NewLife.MQTT**는 **완전 자체 개발, 서드파티 의존성 제로, MIT 라이선스**의 MQTT 프로토콜 완전 구현입니다. 단일 NuGet 패키지로 기능이 완비된 `MqttClient`와 고성능 `MqttServer`(브로커)를 함께 제공하며, .NET Framework 4.5부터 .NET 10까지 주요 런타임을 지원합니다.
+**NewLife.MQTT**는 **완전 자체 개발, 서드파티 의존성 제로, MIT 라이선스**의 MQTT 프로토콜 완전 구현입니다. 단일 NuGet 패키지로 기능이 완비된 `MqttClient`와 고성능 `MqttServer`(브로커)를 함께 제공하며, .NET Framework 4.5부터 .NET 11까지 주요 런타임을 지원합니다.
 
 ## 📖 문서 안내
 

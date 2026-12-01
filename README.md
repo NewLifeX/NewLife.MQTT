@@ -15,7 +15,7 @@
 🌐 [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Español](README.es.md) | [Deutsch](README.de.md) | [日本語](README.ja.md) | [Français](README.fr.md) | [Português](README.pt.md) | [Русский](README.ru.md) | [한국어](README.ko.md) | [العربية](README.ar.md)
 <!-- lang:end -->
 
-**NewLife.MQTT** is a **fully self-developed, zero third-party dependency, MIT-licensed** complete MQTT protocol implementation. A single NuGet package provides both a fully featured `MqttClient` and a high-performance `MqttServer` (broker), covering every mainstream runtime from .NET Framework 4.5 to .NET 10.
+**NewLife.MQTT** is a **fully self-developed, zero third-party dependency, MIT-licensed** complete MQTT protocol implementation. A single NuGet package provides both a fully featured `MqttClient` and a high-performance `MqttServer` (broker), covering every mainstream runtime from .NET Framework 4.5 to .NET 11.
 
 ## 📖 Documentation Navigation
 

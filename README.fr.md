@@ -16,7 +16,7 @@
 
 > Cette traduction peut être en retard sur la version [English README](README.md).
 
-**NewLife.MQTT** est une implémentation complète du protocole MQTT, **entièrement auto-développée, sans dépendance tierce et sous licence MIT**. Un seul package NuGet fournit à la fois un `MqttClient` complet et un `MqttServer` (broker) hautes performances, couvrant tous les runtimes principaux de .NET Framework 4.5 à .NET 10.
+**NewLife.MQTT** est une implémentation complète du protocole MQTT, **entièrement auto-développée, sans dépendance tierce et sous licence MIT**. Un seul package NuGet fournit à la fois un `MqttClient` complet et un `MqttServer` (broker) hautes performances, couvrant tous les runtimes principaux de .NET Framework 4.5 à .NET 11.
 
 ## 📖 Navigation de la documentation
 

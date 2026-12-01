@@ -16,7 +16,7 @@
 
 > 本翻譯可能落後，以 [English README](README.md) 為準。
 
-**NewLife.MQTT** 是一款**完全自主研發、零第三方依賴、MIT 開源**的 MQTT 完整協定實作，以單一 NuGet 套件同時提供功能完整的 `MqttClient` 用戶端與高效能 `MqttServer` 服務端（Broker），涵蓋 .NET Framework 4.5 至 .NET 10 全部主流執行環境。
+**NewLife.MQTT** 是一款**完全自主研發、零第三方依賴、MIT 開源**的 MQTT 完整協定實作，以單一 NuGet 套件同時提供功能完整的 `MqttClient` 用戶端與高效能 `MqttServer` 服務端（Broker），涵蓋 .NET Framework 4.5 至 .NET 11 全部主流執行環境。
 
 ## 📖 文件導覽
 
